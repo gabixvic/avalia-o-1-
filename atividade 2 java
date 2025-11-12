@@ -1,0 +1,25 @@
+public class Copy {
+    public static void main(String[] args) {
+        // 1️⃣ Criar um vetor de origem com alguns números
+        int[] origem = {10, 20, 30, 40, 50};
+
+        // 2️⃣ Criar um vetor de destino com o mesmo tamanho
+        int[] destino = new int[origem.length];
+
+        // 3️⃣ Copiar os elementos de origem para destino
+        for (int i = 0; i < origem.length; i++) {
+            destino[i] = origem[i];
+        }
+
+        // 4️⃣ Exibir os dois vetores
+        System.out.println("Vetor original:");
+        for (int num : origem) {
+            System.out.print(num + " ");
+        }
+
+        System.out.println("\n\nVetor copiado:");
+        for (int num : destino) {
+            System.out.print(num + "ola ,essa é a atividade 2  ");
+        }
+    }
+}
